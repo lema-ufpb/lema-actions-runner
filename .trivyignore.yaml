@@ -4,6 +4,11 @@
 # Revisado em 2026-11-09 (build agendado falhou por expiracao das excecoes de 2026-11-04):
 # trivy 0.76.2, yq 4.54.3 e apt (rebuild sem cache) ja trazem as correcoes e foram removidos.
 vulnerabilities:
+  - id: CVE-2026-114149
+    paths:
+      - "home/runner/bin/Runner.Worker.deps.json"
+    statement: "Upstream do runner: Microsoft.AspNetCore.WebUtilities 8.0.25 embutido no actions-runner v2.338.2 (latest); sem correcao possivel por nos, depende de novo release upstream."
+    expired_at: 2026-11-23
   - id: CVE-2026-102276
     paths:
       - "home/runner/externals/**"
