@@ -63,6 +63,8 @@ jobs:
           context: .
           platforms: linux/amd64
           load: true
+          pull: true
+          no-cache: ${{ github.event_name == 'schedule' }}
           provenance: false
           tags: ${{ env.IMAGE }}:scan
           cache-from: type=gha
