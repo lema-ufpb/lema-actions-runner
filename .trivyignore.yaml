@@ -315,3 +315,55 @@ vulnerabilities:
       - "usr/local/lib/node_modules/npm/**"
     statement: "Dependencia embutida no npm do runner (cross-spawn 7.0.3, so afeta Windows); depende de novo release upstream do runner/node."
     expired_at: 2026-12-28
+
+  # Revisado em 2026-12-16: Go stdlib 1.27.4 e golang.org/x/net 0.62 nos binarios Go (docker, gh, kustomize, trivy, buildx, compose); ferramentas ja nas ultimas versoes, aguardam rebuild upstream com Go 1.27.5 / x/net 0.64.
+  - id: CVE-2026-97044
+    paths:
+      - "usr/bin/docker"
+      - "usr/local/bin/gh"
+      - "usr/local/bin/kustomize"
+      - "usr/local/bin/trivy"
+      - "usr/local/lib/docker/cli-plugins/docker-buildx"
+      - "usr/local/lib/docker/cli-plugins/docker-compose"
+    statement: "Upstream das ferramentas: Go stdlib/x/net embutido nos binarios (Go 1.27.4); correcao em Go 1.27.5 / x/net 0.64.0 exige novo release de cada ferramenta."
+    expired_at: 2026-12-28
+  - id: CVE-2026-97047
+    paths:
+      - "usr/bin/docker"
+      - "usr/local/bin/gh"
+      - "usr/local/bin/kustomize"
+      - "usr/local/bin/trivy"
+      - "usr/local/lib/docker/cli-plugins/docker-buildx"
+      - "usr/local/lib/docker/cli-plugins/docker-compose"
+    statement: "Upstream das ferramentas: Go stdlib/x/net embutido nos binarios (Go 1.27.4); correcao em Go 1.27.5 / x/net 0.64.0 exige novo release de cada ferramenta."
+    expired_at: 2026-12-28
+  - id: CVE-2026-97048
+    paths:
+      - "usr/bin/docker"
+      - "usr/local/bin/gh"
+      - "usr/local/bin/kustomize"
+      - "usr/local/bin/trivy"
+      - "usr/local/lib/docker/cli-plugins/docker-buildx"
+      - "usr/local/lib/docker/cli-plugins/docker-compose"
+    statement: "Upstream das ferramentas: Go stdlib/x/net embutido nos binarios (Go 1.27.4); correcao em Go 1.27.5 / x/net 0.64.0 exige novo release de cada ferramenta."
+    expired_at: 2026-12-28
+  - id: CVE-2026-97049
+    paths:
+      - "usr/bin/docker"
+      - "usr/local/bin/gh"
+      - "usr/local/bin/kustomize"
+      - "usr/local/bin/trivy"
+      - "usr/local/lib/docker/cli-plugins/docker-buildx"
+      - "usr/local/lib/docker/cli-plugins/docker-compose"
+    statement: "Upstream das ferramentas: Go stdlib/x/net embutido nos binarios (Go 1.27.4); correcao em Go 1.27.5 / x/net 0.64.0 exige novo release de cada ferramenta."
+    expired_at: 2026-12-28
+  - id: CVE-2026-97053
+    paths:
+      - "usr/bin/docker"
+      - "usr/local/bin/gh"
+      - "usr/local/bin/kustomize"
+      - "usr/local/bin/trivy"
+      - "usr/local/lib/docker/cli-plugins/docker-buildx"
+      - "usr/local/lib/docker/cli-plugins/docker-compose"
+    statement: "Upstream das ferramentas: Go stdlib/x/net embutido nos binarios (Go 1.27.4); correcao em Go 1.27.5 / x/net 0.64.0 exige novo release de cada ferramenta."
+    expired_at: 2026-12-28
