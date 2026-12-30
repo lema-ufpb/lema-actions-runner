@@ -140,9 +140,9 @@ HIGH/CRITICAL com correção disponível (`ignore-unfixed`). O build também rod
 
 Exceções ficam em [`.trivyignore.yaml`](.trivyignore.yaml): cada CVE é listado
 explicitamente, **escopado ao caminho do componente** (nada é silenciado globalmente) e com
-`expired_at`. São achados em componentes que não controlamos: o npm embutido em
-`/home/runner/externals`, as dependências .NET em `/home/runner/bin` (ambos do runner
-oficial) e a toolchain Go dos releases mais recentes de `kustomize`, `yq` e `buildx`.
+`expired_at`. São achados em componentes que não controlamos: o `tar` embutido no npm (o da
+imagem e o de `/home/runner/externals`) e a toolchain Go dos releases mais recentes de
+`kustomize`, `trivy`, `docker buildx` e `docker compose`.
 Ao expirar, o gate volta a falhar, forçando a revisão (atualizar runner/ferramentas e
 remover as entradas já corrigidas). Para listar o que ainda é necessário:
 `trivy image --severity HIGH,CRITICAL --ignore-unfixed <imagem>` sem o ignorefile.
